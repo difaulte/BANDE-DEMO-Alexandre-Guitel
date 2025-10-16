@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alexandre Guitel — Bande démo d’animation 2D (2025)</title>
+  <style>
+    /* Palette froide et design sobre */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #1e2a78, #5c6bc0);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      letter-spacing: 1px;
+    }
+
+    video {
+      width: 80%;
+      max-width: 900px;
+      border-radius: 16px;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+      margin-bottom: 1.5rem;
+      transition: transform 0.3s ease;
+    }
+
+    video:hover {
+      transform: scale(1.02);
+    }
+
+    footer {
+      margin-top: 1rem;
+      font-size: 1rem;
+    }
+
+    footer a {
+      color: #a7b8ff;
+      text-decoration: none;
+      margin: 0 0.8rem;
+      transition: color 0.3s ease;
+    }
+
+    footer a:hover {
+      color: #ffffff;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 1.3rem;
+      }
+      video {
+        width: 95%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Alexandre Guitel — Bande démo d’animation 2D (2025)</h1>
+
+  <video controls poster="" preload="metadata">
+    <source src="BANDE_DEMO_2D.mp4" type="video/mp4">
+    Votre navigateur ne supporte pas la lecture vidéo.
+  </video>
+
+  <footer>
+    <a href="https://www.instagram.com/alex_guitel/" target="_blank">Instagram</a> |
+    <a href="https://www.linkedin.com/in/alexandre-guitel-32a47135a/" target="_blank">LinkedIn</a>
+  </footer>
+
+</body>
+</html>
